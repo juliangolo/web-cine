@@ -1,0 +1,16 @@
+doctype html
+html(lang="es")
+    head
+        meta(charset="UTF-8")
+        title Cartelera del Cine
+    body
+        h1 Cartelera Actual
+        p Estas son las películas disponibles:
+        
+        //- Creamos una lista desordenada (ul)
+        ul
+            //- Pug recorre el array 'peliculas' que le enviamos desde el controlador
+            each peli in peliculas
+                li
+                    strong= peli.titulo 
+                    |  - Dirigida por #{peli.director} (#{peli.anio})

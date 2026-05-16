@@ -1,0 +1,6 @@
+[
+    { "id": 1, "titulo": "Dune: Parte Dos", "director": "Denis Villeneuve", "anio": 2024 },
+    { "id": 2, "titulo": "Oppenheimer", "director": "Christopher Nolan", "anio": 2023 },
+    { "id": 3, "titulo": "El Padrino", "director": "Francis Ford Coppola", "anio": 1972 },
+    { "id": 4, "titulo": "Matrix", "director": "Hermanas Wachowski", "anio": 1999 }
+]
